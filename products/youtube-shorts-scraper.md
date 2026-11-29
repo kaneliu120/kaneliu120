@@ -23,6 +23,9 @@ A spreadsheet of YouTube Shorts for a search term or one creator's channel, one 
 | Free sample | [Online sample preview](https://shop.opendata.best/samples/youtube-shorts-list) |
 | Free sample | [Download the sample CSV (no login)](https://shop.opendata.best/samples/youtube-shorts-list.csv) |
 | Apify Store | [Apify Actor youtube-shorts-scraper](https://apify.com/lentic_clockss/youtube-shorts-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source youtube-shorts-scraper)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/youtube-shorts-scraper/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/youtube-shorts-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/youtube-shorts-scraper.md) |
 | Web page | [https://kaneliu120.github.io/datasets/youtube-shorts-scraper/](https://kaneliu120.github.io/datasets/youtube-shorts-scraper/) |
@@ -394,4 +397,4 @@ Yes. Fill both target lists. Keep videoId when merging exports so you can identi
 - [TikTok Hashtag Videos | Plays, Likes & Sound Titles](tiktok-com.md)
 - [YouTube Videos | Views, Length & Channels](youtube-research-scraper.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

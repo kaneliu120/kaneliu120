@@ -27,12 +27,18 @@ A spreadsheet of public Realtor.com real estate agent directory profiles for the
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/realtor-com-agents/openapi.json) |
 | Apify Store | [Apify Actor realtor-com-agents-scraper](https://apify.com/lentic_clockss/realtor-com-agents-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/realtor-com-agents/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-global-real-estate-data/api/realtor-com-real-estate-agents-directory) |
+| RapidAPI | [RapidAPI listing (Global Real Estate Data team)](https://rapidapi.com/opendata-best-global-real-estate-data/api/realtor-com-real-estate-agents-directory) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-realtor-com-agents.opendata.best/s/realtor-com-agents/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source realtor-com-agents)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/realtor-com-agents/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/realtor-agents.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/realtor-com-agents.md) |
 | Web page | [https://kaneliu120.github.io/datasets/realtor-com-agents/](https://kaneliu120.github.io/datasets/realtor-com-agents/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/realtor-com-agents/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/realtor-com-agents/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -506,4 +512,4 @@ Yes. Set location to a ZIP such as 78701 , or use City, ST . Do not send a state
 - [Zoopla UK Property Listings | Sale, Rent & Sold Prices](zoopla-co-uk.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -27,12 +27,18 @@ This page offers a CSV of Allegro marketplace search results for your keyword in
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/allegro-pl/openapi.json) |
 | Apify Store | [Apify Actor allegro-scraper](https://apify.com/lentic_clockss/allegro-scraper) |
+| RapidAPI | [RapidAPI listing (OpenData Best-Default team)](https://rapidapi.com/opendata-best-opendata-best-default/api/allegro-products-prices-and-sellers) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/allegro-poland) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source allegro-pl)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/allegro-pl/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/allegro-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/allegro-pl.md) |
 | Web page | [https://kaneliu120.github.io/datasets/allegro-pl/](https://kaneliu120.github.io/datasets/allegro-pl/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/allegro-pl/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/allegro-poland` (API.market key required).
 
 ## Overview
 
@@ -735,4 +741,4 @@ No. searchEan is the searched code. Enable enrichDetails and compare it with the
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

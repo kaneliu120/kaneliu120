@@ -26,6 +26,9 @@ A spreadsheet of Travelstart flight search results for one route in Africa or th
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/travelstart-com/openapi.json) |
 | Apify Store | [Apify Actor travelstart-scraper](https://apify.com/lentic_clockss/travelstart-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source travelstart-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/travelstart-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/travelstart-flights.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/travelstart-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/travelstart-com/](https://kaneliu120.github.io/datasets/travelstart-com/) |
@@ -649,4 +652,4 @@ A query alone selects suggestions ; set mode: hotelsSearch explicitly for a hote
 - [Trip.com Hotels | Prices, Ratings & Review Counts](trip-com.md)
 - [TripAdvisor Places | Hotels, Restaurants & Attractions](tripadvisor-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

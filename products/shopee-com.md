@@ -28,12 +28,21 @@ A spreadsheet of public Shopee products related to your keyword in one regional 
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/shopee-com/openapi.json) |
 | Apify Store | [Apify Actor shopee-search-scraper](https://apify.com/lentic_clockss/shopee-search-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/shopee-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (OpenData Best-Default team)](https://rapidapi.com/opendata-best-opendata-best-default/api/shopee-regional-products-suggestions-and-shops) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/shopee-products) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-shopee-com.opendata.best/s/shopee-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source shopee-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/shopee-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/shopee-search-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/shopee-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/shopee-com/](https://kaneliu120.github.io/datasets/shopee-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/shopee-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/shopee-products` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/shopee-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -526,4 +535,4 @@ No. This is an independent Actor returning structured Shopee data through Apify.
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -23,6 +23,9 @@ A spreadsheet of public TikTok videos for the hashtags you name, one row per vid
 | Free sample | [Online sample preview](https://shop.opendata.best/samples/tiktok-topic-heat) |
 | Free sample | [Download the sample CSV (no login)](https://shop.opendata.best/samples/tiktok-topic-heat.csv) |
 | Apify Store | [Apify Actor tiktok-scraper](https://apify.com/lentic_clockss/tiktok-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source tiktok-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/tiktok-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/tiktok-topic-heat.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/tiktok-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/tiktok-com/](https://kaneliu120.github.io/datasets/tiktok-com/) |
@@ -462,4 +465,4 @@ Set downloadVideos to true . Successful downloads add downloadUrl without anothe
 - [YouTube Shorts | Views, Channels & Video Links](youtube-shorts-scraper.md)
 - [YouTube Videos | Views, Length & Channels](youtube-research-scraper.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

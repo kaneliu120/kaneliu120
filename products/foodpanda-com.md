@@ -28,12 +28,21 @@ A spreadsheet of Foodpanda restaurants in Asian cities such as Hong Kong, Taipei
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/foodpanda-com/openapi.json) |
 | Apify Store | [Apify Actor foodpanda-scraper](https://apify.com/lentic_clockss/foodpanda-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/foodpanda-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (Food Delivery Data team)](https://rapidapi.com/opendata-best-food-delivery-data/api/foodpanda-asia-restaurants-and-menus) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/foodpanda-restaurants) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-foodpanda-com.opendata.best/s/foodpanda-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source foodpanda-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/foodpanda-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/foodpanda-menus.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/foodpanda-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/foodpanda-com/](https://kaneliu120.github.io/datasets/foodpanda-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/foodpanda-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/foodpanda-restaurants` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/foodpanda-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -724,4 +733,4 @@ If star ratings exist, review mode can return one reviewSummary row instead. No 
 - [Uber Eats Stores | Ratings, Price Levels & Delivery Times](ubereats-com.md)
 - [Wolt Restaurants & Venues | Ratings, Price Range & Fees](wolt-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

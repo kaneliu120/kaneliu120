@@ -26,12 +26,18 @@ A spreadsheet of Temu products found through web search for your keyword and cou
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/temu-com/openapi.json) |
 | Apify Store | [Apify Actor temu-scraper](https://apify.com/lentic_clockss/temu-scraper) |
+| RapidAPI | [RapidAPI listing (OpenData Best-Default team)](https://rapidapi.com/opendata-best-opendata-best-default/api/temu-regional-products-prices-and-variants) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/temu-products) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source temu-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/temu-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/temu-price-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/temu-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/temu-com/](https://kaneliu120.github.io/datasets/temu-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/temu-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/temu-products` (API.market key required).
 
 ## Overview
 
@@ -607,4 +613,4 @@ The requested page failed and seoFallback returned alternative snapshots. They a
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -16,6 +16,9 @@ Extract readable text, rendered HTML, CSS-selected fields, and public contact de
 | Channel | Link |
 |---|---|
 | Apify Store | [Apify Actor stealth-web-scraper](https://apify.com/lentic_clockss/stealth-web-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source stealth-web)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/stealth-web/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/stealth-web.md) |
 | Web page | [https://kaneliu120.github.io/datasets/stealth-web/](https://kaneliu120.github.io/datasets/stealth-web/) |
 
@@ -295,4 +298,4 @@ Compact row JSON is limited to 250,000 bytes. HTML, text, selector values and co
 - [Email Risk Validator - Bulk Email Checker & MX Signals](email-risk-validator.md)
 - [Phone Number Validator - Bulk Format & Carrier Lookup](phone-number-intelligence.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -27,11 +27,18 @@ Compare SeatGeek events in your city in a spreadsheet, with dates, venues and li
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/seatgeek-com/openapi.json) |
 | Apify Store | [Apify Actor seatgeek-scraper](https://apify.com/lentic_clockss/seatgeek-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/seatgeek-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/seatgeek-events-and-tickets) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-seatgeek-com.opendata.best/s/seatgeek-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source seatgeek-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/seatgeek-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/seatgeek-events.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/seatgeek-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/seatgeek-com/](https://kaneliu120.github.io/datasets/seatgeek-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/seatgeek-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/seatgeek-com/v1/events` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -719,4 +726,4 @@ A confirmed empty result can finish successfully with zero rows. Collection fail
 - [StubHub Resale Events | Ticket Prices, Venues & Dates](stubhub-com.md)
 - [Ticketmaster Events | Dates, Venues & Sale Status](ticketmaster-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

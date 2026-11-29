@@ -24,6 +24,9 @@ Public LinkedIn job postings for the keyword and city you choose, read from the 
 | Free sample | [Online sample preview](https://shop.opendata.best/samples/linkedin-jobs-list) |
 | Free sample | [Download the sample CSV (no login)](https://shop.opendata.best/samples/linkedin-jobs-list.csv) |
 | Apify Store | [Apify Actor linkedin-jobs-scraper](https://apify.com/lentic_clockss/linkedin-jobs-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source linkedin-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/linkedin-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/linkedin-jobs-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/linkedin-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/linkedin-com/](https://kaneliu120.github.io/datasets/linkedin-com/) |
@@ -532,4 +535,4 @@ Yes. Supply its LinkedIn URL or ID in company , or use companyId . Compare jobId
 - [SEEK Job Listings | Salary Labels, Companies & Dates](seek-com.md)
 - [Upwork Jobs & Freelance Demand](upwork-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

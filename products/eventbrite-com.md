@@ -26,7 +26,10 @@ A spreadsheet of public Eventbrite events for a city or topic, with dates, locat
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/eventbrite-com/openapi.json) |
 | Apify Store | [Apify Actor eventbrite-scraper](https://apify.com/lentic_clockss/eventbrite-scraper) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-travel-and-events-data/api/eventbrite-events-organizers-and-tickets-data) |
+| RapidAPI | [RapidAPI listing (Travel and Events Data team)](https://rapidapi.com/opendata-best-travel-and-events-data/api/eventbrite-events-organizers-and-tickets-data) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source eventbrite-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/eventbrite-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/eventbrite-events.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/eventbrite-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/eventbrite-com/](https://kaneliu120.github.io/datasets/eventbrite-com/) |
@@ -586,4 +589,4 @@ Yes. Put their identifiers in geos . Each city has its own maxResults allowance 
 - [StubHub Resale Events | Ticket Prices, Venues & Dates](stubhub-com.md)
 - [Ticketmaster Events | Dates, Venues & Sale Status](ticketmaster-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

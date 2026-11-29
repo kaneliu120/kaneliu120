@@ -27,12 +27,18 @@ A spreadsheet of Zoopla search results for one UK area: homes for sale or to ren
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/zoopla-co-uk/openapi.json) |
 | Apify Store | [Apify Actor zoopla-scraper](https://apify.com/lentic_clockss/zoopla-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/zoopla-co-uk/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-global-real-estate-data/api/zoopla-uk-listings-sold-prices-and-agents) |
+| RapidAPI | [RapidAPI listing (Global Real Estate Data team)](https://rapidapi.com/opendata-best-global-real-estate-data/api/zoopla-uk-listings-sold-prices-and-agents) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-zoopla-co-uk.opendata.best/s/zoopla-co-uk/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source zoopla-co-uk)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/zoopla-co-uk/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/zoopla-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/zoopla-co-uk.md) |
 | Web page | [https://kaneliu120.github.io/datasets/zoopla-co-uk/](https://kaneliu120.github.io/datasets/zoopla-co-uk/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/zoopla-co-uk/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/zoopla-co-uk/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -542,4 +548,4 @@ No. searchType: "map" returns INVALID_INPUT ; use an area searchType instead.
 - [Zonaprop Argentina Listings | Prices, Expensas & Area](zonaprop-com-ar.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

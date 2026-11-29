@@ -28,12 +28,21 @@ A spreadsheet of products from the Watsons online shops in Hong Kong, Taiwan, th
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/watsons-com/openapi.json) |
 | Apify Store | [Apify Actor watsons-scraper](https://apify.com/lentic_clockss/watsons-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/watsons-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (OpenData Best-Default team)](https://rapidapi.com/opendata-best-opendata-best-default/api/watsons-asia-pacific-products-and-reviews) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/watsons-apac) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-watsons-com.opendata.best/s/watsons-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source watsons-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/watsons-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/watsons-price-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/watsons-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/watsons-com/](https://kaneliu120.github.io/datasets/watsons-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/watsons-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/watsons-apac` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/watsons-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -630,4 +639,4 @@ Member, elite-member and flash-sale prices are collected only where shown to gue
 - [TikTok Shop Products | Global Prices, Sales & Shops](tiktok-shop-com.md)
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

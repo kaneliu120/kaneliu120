@@ -16,6 +16,9 @@ Bulk email verification for CRM and lead lists. Check syntax, MX, disposable/fre
 | Channel | Link |
 |---|---|
 | Apify Store | [Apify Actor email-risk-validator](https://apify.com/lentic_clockss/email-risk-validator) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source email-risk-validator)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/email-risk-validator/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/email-risk-validator.md) |
 | Web page | [https://kaneliu120.github.io/datasets/email-risk-validator/](https://kaneliu120.github.io/datasets/email-risk-validator/) |
 
@@ -280,4 +283,4 @@ The Actor's developer allows free Apify plan users 10 runs and 1,000 results per
 - [Phone Number Validator - Bulk Format & Carrier Lookup](phone-number-intelligence.md)
 - [Stealth Web Scraper - HTML, Text & Contact Data](stealth-web.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

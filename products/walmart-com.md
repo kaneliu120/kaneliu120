@@ -28,12 +28,21 @@ A spreadsheet of Walmart products for your search in the United States, Canada o
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/walmart-com/openapi.json) |
 | Apify Store | [Apify Actor walmart-scraper](https://apify.com/lentic_clockss/walmart-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/walmart-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/walmart-products-and-reviews) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/walmart-products) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-walmart-com.opendata.best/s/walmart-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source walmart-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/walmart-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/walmart-price-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/walmart-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/walmart-com/](https://kaneliu120.github.io/datasets/walmart-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/walmart-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/walmart-products` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/walmart-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -655,4 +664,4 @@ No. Product mode and search/browse enrichment provide only available product-pag
 - [TikTok Shop Products | Global Prices, Sales & Shops](tiktok-shop-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

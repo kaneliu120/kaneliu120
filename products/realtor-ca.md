@@ -26,7 +26,10 @@ This product delivers public Realtor.ca residential MLS listings from across Can
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/realtor-ca/openapi.json) |
 | Apify Store | [Apify Actor realtor-ca-scraper](https://apify.com/lentic_clockss/realtor-ca-scraper) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-global-real-estate-data/api/realtor-ca-canadian-mls-property-listings) |
+| RapidAPI | [RapidAPI listing (Global Real Estate Data team)](https://rapidapi.com/opendata-best-global-real-estate-data/api/realtor-ca-canadian-mls-property-listings) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source realtor-ca)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/realtor-ca/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/realtor-ca-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/realtor-ca.md) |
 | Web page | [https://kaneliu120.github.io/datasets/realtor-ca/](https://kaneliu120.github.io/datasets/realtor-ca/) |
@@ -633,4 +636,4 @@ Listing records on the public API do not expose plaintext emails ( emails stays 
 - [Zoopla UK Property Listings | Sale, Rent & Sold Prices](zoopla-co-uk.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

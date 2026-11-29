@@ -27,12 +27,19 @@ This page sells a file of public Rappi merchant pages for a Latin American city 
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/rappi-com/openapi.json) |
 | Apify Store | [Apify Actor rappi-scraper](https://apify.com/lentic_clockss/rappi-scraper) |
+| RapidAPI | [RapidAPI listing (Food Delivery Data team)](https://rapidapi.com/opendata-best-food-delivery-data/api/rappi-latin-america-restaurants-and-stores) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/rappi-latam) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-rappi-com.opendata.best/s/rappi-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source rappi-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/rappi-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/rappi-menus.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/rappi-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/rappi-com/](https://kaneliu120.github.io/datasets/rappi-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/rappi-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/rappi-latam` (API.market key required).
 
 ## Overview
 
@@ -669,4 +676,4 @@ A delivery-brand link lists chain locations. A restaurant link identifies one st
 - [Uber Eats Stores | Ratings, Price Levels & Delivery Times](ubereats-com.md)
 - [Wolt Restaurants & Venues | Ratings, Price Range & Fees](wolt-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

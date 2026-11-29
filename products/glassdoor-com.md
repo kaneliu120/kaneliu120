@@ -28,12 +28,17 @@ A CSV file of public Glassdoor jobs for your keyword and city, with employer rat
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/glassdoor-com/openapi.json) |
 | Apify Store | [Apify Actor glassdoor-scraper](https://apify.com/lentic_clockss/glassdoor-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/glassdoor-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-jobs-and-talent-data/api/glassdoor-jobs-reviews-and-salaries) |
+| RapidAPI | [RapidAPI listing (Jobs and Talent Data team)](https://rapidapi.com/opendata-best-jobs-and-talent-data/api/glassdoor-jobs-reviews-and-salaries) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source glassdoor-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/glassdoor-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/glassdoor-jobs.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/glassdoor-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/glassdoor-com/](https://kaneliu120.github.io/datasets/glassdoor-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/glassdoor-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/glassdoor-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -570,4 +575,4 @@ Company names are used in Glassdoor page URLs; keep the source spelling and casi
 - [SEEK Job Listings | Salary Labels, Companies & Dates](seek-com.md)
 - [Upwork Jobs & Freelance Demand](upwork-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

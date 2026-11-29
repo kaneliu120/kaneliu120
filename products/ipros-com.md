@@ -27,12 +27,18 @@ A spreadsheet of Japanese industrial products and the companies that list them o
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/ipros-com/openapi.json) |
 | Apify Store | [Apify Actor ipros-scraper](https://apify.com/lentic_clockss/ipros-scraper) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/ipros-japan-industrial-manufacturers-and-products) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/ipros-japan) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source ipros-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/ipros-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/ipros-b2b.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/ipros-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/ipros-com/](https://kaneliu120.github.io/datasets/ipros-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/ipros-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/ipros-japan` (API.market key required).
 
 ## Overview
 
@@ -553,4 +559,4 @@ No. Catalog metadata and inquiryUrl links are extracted when public, without log
 - [Thomasnet US Supplier Profiles | Sales, Staff & Headings](thomasnet-com.md)
 - [Xometry Capability Pages | Processes, Materials & Cases](xometry-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

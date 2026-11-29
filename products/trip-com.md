@@ -27,12 +27,18 @@ A spreadsheet of Trip.com hotel results for one city and your dates, one row per
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/trip-com/openapi.json) |
 | Apify Store | [Apify Actor trip-com-scraper](https://apify.com/lentic_clockss/trip-com-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/trip-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-travel-and-events-data/api/trip-com-hotels-trains-and-attractions-data) |
+| RapidAPI | [RapidAPI listing (Travel and Events Data team)](https://rapidapi.com/opendata-best-travel-and-events-data/api/trip-com-hotels-trains-and-attractions-data) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-trip-com.opendata.best/s/trip-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source trip-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/trip-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/trip-com-travel.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/trip-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/trip-com/](https://kaneliu120.github.io/datasets/trip-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/trip-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/trip-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -536,4 +542,4 @@ No Trip.com login or official Trip.com API key is required. You need an Apify ac
 - [Travelstart Flight Offers | Fares, Airlines & Baggage Rules](travelstart-com.md)
 - [TripAdvisor Places | Hotels, Restaurants & Attractions](tripadvisor-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

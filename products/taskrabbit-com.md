@@ -28,12 +28,18 @@ The Taskers TaskRabbit features for one service in one city, such as help-moving
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/taskrabbit-com/openapi.json) |
 | Apify Store | [Apify Actor taskrabbit-scraper](https://apify.com/lentic_clockss/taskrabbit-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/taskrabbit-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-local-and-home-services-data/api/taskrabbit-taskers-and-services-data) |
+| RapidAPI | [RapidAPI listing (Local and Home Services Data team)](https://rapidapi.com/opendata-best-local-and-home-services-data/api/taskrabbit-taskers-and-services-data) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-taskrabbit-com.opendata.best/s/taskrabbit-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source taskrabbit-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/taskrabbit-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/taskrabbit-taskers.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/taskrabbit-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/taskrabbit-com/](https://kaneliu120.github.io/datasets/taskrabbit-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/taskrabbit-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/taskrabbit-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -528,4 +534,4 @@ No. Keyword search, near-me forms, booking, hiring, map search, contact forms an
 - [US Building Permits & Licenses | Cost, Contractor & Status](us-permits-licenses.md)
 - [Yelp Business Leads | Ratings, Phones & Addresses by City](yelp-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

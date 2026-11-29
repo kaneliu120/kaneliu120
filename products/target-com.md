@@ -26,6 +26,9 @@ A spreadsheet of Target catalog products for your keyword, with current and regu
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/target-com/openapi.json) |
 | Apify Store | [Apify Actor target-scraper](https://apify.com/lentic_clockss/target-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source target-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/target-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/target-price-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/target-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/target-com/](https://kaneliu120.github.io/datasets/target-com/) |
@@ -740,4 +743,4 @@ No. Coverage is Target.com US retail data in USD; ZIP and store fields only adju
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

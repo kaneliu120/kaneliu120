@@ -24,6 +24,9 @@ A spreadsheet of ads from TikTok's public Commercial Content Library for a keywo
 | Free sample | [Online sample preview](https://shop.opendata.best/samples/tiktok-ads-intelligence) |
 | Free sample | [Download the sample CSV (no login)](https://shop.opendata.best/samples/tiktok-ads-intelligence.csv) |
 | Apify Store | [Apify Actor tiktok-ads-top-ads-actor](https://apify.com/lentic_clockss/tiktok-ads-top-ads-actor) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source tiktok-ads-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/tiktok-ads-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/tiktok-ads-intelligence.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/tiktok-ads-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/tiktok-ads-com/](https://kaneliu120.github.io/datasets/tiktok-ads-com/) |
@@ -500,4 +503,4 @@ When RUN_SUMMARY.nextCursor is non-null, paste it into cursor and keep the same 
 - [YouTube Shorts | Views, Channels & Video Links](youtube-shorts-scraper.md)
 - [YouTube Videos | Views, Length & Channels](youtube-research-scraper.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

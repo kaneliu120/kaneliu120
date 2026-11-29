@@ -28,12 +28,21 @@ A spreadsheet of wholesale offers from 1688 Global search: one public product pe
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/alibaba-1688-com/openapi.json) |
 | Apify Store | [Apify Actor 1688-global-scraper](https://apify.com/lentic_clockss/1688-global-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/alibaba-1688-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/1688-global-wholesale-and-suppliers) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/alibaba-1688-wholesale) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-alibaba-1688-com.opendata.best/s/alibaba-1688-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source alibaba-1688-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/alibaba-1688-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/1688-product-search.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/alibaba-1688-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/alibaba-1688-com/](https://kaneliu120.github.io/datasets/alibaba-1688-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/alibaba-1688-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/alibaba-1688-wholesale` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/alibaba-1688-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -756,4 +765,4 @@ Yes. Confirmed empty searches and diff_only incremental runs with no changes fin
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

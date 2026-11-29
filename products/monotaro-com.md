@@ -27,12 +27,21 @@ This page offers a spreadsheet of MonotaRO Japan industrial supply listings, bol
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/monotaro-com/openapi.json) |
 | Apify Store | [Apify Actor monotaro-scraper](https://apify.com/lentic_clockss/monotaro-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/monotaro-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/monotaro-japan-industrial-mro-catalog) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/monotaro-mro) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-monotaro-com.opendata.best/s/monotaro-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source monotaro-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/monotaro-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/monotaro-mro.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/monotaro-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/monotaro-com/](https://kaneliu120.github.io/datasets/monotaro-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/monotaro-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/monotaro-mro` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/monotaro-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -617,4 +626,4 @@ The ID may be invalid, or no products may match your filters. Try categories to 
 - [Thomasnet US Supplier Profiles | Sales, Staff & Headings](thomasnet-com.md)
 - [Xometry Capability Pages | Processes, Materials & Cases](xometry-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -28,12 +28,22 @@ A spreadsheet of North American manufacturers and industrial suppliers from publ
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/thomasnet-com/openapi.json) |
 | Apify Store | [Apify Actor thomasnet-scraper](https://apify.com/lentic_clockss/thomasnet-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/thomasnet-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/thomasnet-us-industrial-suppliers) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/thomasnet-suppliers) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-thomasnet-com.opendata.best/s/thomasnet-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source thomasnet-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| n8n | [Dedicated n8n node package for this source](https://www.npmjs.com/package/n8n-nodes-thomasnet-suppliers) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/thomasnet-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/thomasnet-suppliers.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/thomasnet-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/thomasnet-com/](https://kaneliu120.github.io/datasets/thomasnet-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/thomasnet-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/thomasnet-suppliers` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/thomasnet-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -642,4 +652,4 @@ Category-tree data may be unavailable, or the subtree may have no matching entri
 - [MonotaRO Catalog Products | Yen Prices, Brands & Specs](monotaro-com.md)
 - [Xometry Capability Pages | Processes, Materials & Cases](xometry-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

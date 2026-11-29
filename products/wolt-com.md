@@ -27,12 +27,21 @@ Compare public Wolt restaurants and shops for your city or delivery point in a C
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/wolt-com/openapi.json) |
 | Apify Store | [Apify Actor wolt-scraper](https://apify.com/lentic_clockss/wolt-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/wolt-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (Food Delivery Data team)](https://rapidapi.com/opendata-best-food-delivery-data/api/wolt-restaurants-stores-and-menus) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/wolt-restaurants) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-wolt-com.opendata.best/s/wolt-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source wolt-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/wolt-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/wolt-menus.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/wolt-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/wolt-com/](https://kaneliu120.github.io/datasets/wolt-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/wolt-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/wolt-restaurants` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/wolt-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -590,4 +599,4 @@ Use venue with a retail slug or pass the venue URL. Enable includeMenu for menu 
 - [Talabat Restaurants & Menus | Dishes, Prices & Area IDs](talabat-com.md)
 - [Uber Eats Stores | Ratings, Price Levels & Delivery Times](ubereats-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -16,6 +16,9 @@ Bulk phone number validation API for CRM and lead lists. Normalize to E.164; ret
 | Channel | Link |
 |---|---|
 | Apify Store | [Apify Actor phone-number-intelligence](https://apify.com/lentic_clockss/phone-number-intelligence) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source phone-number-intelligence)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/phone-number-intelligence/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/phone-number-intelligence.md) |
 | Web page | [https://kaneliu120.github.io/datasets/phone-number-intelligence/](https://kaneliu120.github.io/datasets/phone-number-intelligence/) |
 
@@ -280,4 +283,4 @@ No. You only need an Apify account to run the Actor.
 - [Email Risk Validator - Bulk Email Checker & MX Signals](email-risk-validator.md)
 - [Stealth Web Scraper - HTML, Text & Contact Data](stealth-web.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

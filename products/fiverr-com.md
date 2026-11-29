@@ -27,12 +27,18 @@ Public Fiverr search and category listings turned into a CSV file, one gig per r
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/fiverr-com/openapi.json) |
 | Apify Store | [Apify Actor fiverr-programming-tech-gigs-scraper](https://apify.com/lentic_clockss/fiverr-programming-tech-gigs-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/fiverr-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-jobs-and-talent-data/api/fiverr-gigs-reviews-and-sellers) |
+| RapidAPI | [RapidAPI listing (Jobs and Talent Data team)](https://rapidapi.com/opendata-best-jobs-and-talent-data/api/fiverr-gigs-reviews-and-sellers) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-fiverr-com.opendata.best/s/fiverr-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source fiverr-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/fiverr-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/fiverr-gigs.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/fiverr-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/fiverr-com/](https://kaneliu120.github.io/datasets/fiverr-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/fiverr-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/fiverr-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -554,4 +560,4 @@ sellerLimit defaults to 0. Raising it permits profiles after search/category gig
 - [SEEK Job Listings | Salary Labels, Companies & Dates](seek-com.md)
 - [Upwork Jobs & Freelance Demand](upwork-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

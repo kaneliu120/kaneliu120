@@ -27,12 +27,18 @@ This page offers public SeLoger listings for flats, houses, land, parking spaces
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/seloger-com/openapi.json) |
 | Apify Store | [Apify Actor seloger-property-scraper](https://apify.com/lentic_clockss/seloger-property-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/seloger-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-regional-property-data/api/seloger-france-property-listings-data) |
+| RapidAPI | [RapidAPI listing (Regional Property Data team)](https://rapidapi.com/opendata-best-regional-property-data/api/seloger-france-property-listings-data) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-seloger-com.opendata.best/s/seloger-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source seloger-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/seloger-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/seloger-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/seloger-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/seloger-com/](https://kaneliu120.github.io/datasets/seloger-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/seloger-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/seloger-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -588,4 +594,4 @@ Listing rows leave emails empty. Agency profiles can provide published email add
 - [Zoopla UK Property Listings | Sale, Rent & Sold Prices](zoopla-co-uk.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

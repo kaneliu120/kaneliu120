@@ -27,12 +27,17 @@ Compare public GitHub repositories for your search, topic or organization in a s
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/github-com/openapi.json) |
 | Apify Store | [Apify Actor github-scraper](https://apify.com/lentic_clockss/github-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/github-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/github-repositories-issues-and-profiles-data) |
+| RapidAPI | [RapidAPI listing (Developer AI and Web Data team)](https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/github-repositories-issues-and-profiles-data) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source github-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/github-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/github-repositories.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/github-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/github-com/](https://kaneliu120.github.io/datasets/github-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/github-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/github-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -652,4 +657,4 @@ No. Issue, pull-request and discussion rows contain metadata rather than bodies 
 - [Google Play Apps | Installs, Ratings & Developer Contacts](play-google-com.md)
 - [Hugging Face Models | Tasks, Downloads & Licenses](huggingface-co.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

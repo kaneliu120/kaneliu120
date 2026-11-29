@@ -28,12 +28,18 @@ A spreadsheet of public OpenSooq real estate classifieds from about 20 MENA coun
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/opensooq-com/openapi.json) |
 | Apify Store | [Apify Actor opensooq-real-estate-scraper](https://apify.com/lentic_clockss/opensooq-real-estate-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/opensooq-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-global-real-estate-data/api/opensooq-mena-real-estate-listings) |
+| RapidAPI | [RapidAPI listing (Global Real Estate Data team)](https://rapidapi.com/opendata-best-global-real-estate-data/api/opensooq-mena-real-estate-listings) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-opensooq-com.opendata.best/s/opensooq-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source opensooq-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/opensooq-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/opensooq-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/opensooq-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/opensooq-com/](https://kaneliu120.github.io/datasets/opensooq-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/opensooq-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/opensooq-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -611,4 +617,4 @@ No full-phone reveal is provided. The Actor records visible masked snippets as p
 - [Zoopla UK Property Listings | Sale, Rent & Sold Prices](zoopla-co-uk.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -28,12 +28,18 @@ A spreadsheet of StubHub events for an artist, team or city, with the lowest and
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/stubhub-com/openapi.json) |
 | Apify Store | [Apify Actor stubhub-scraper](https://apify.com/lentic_clockss/stubhub-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/stubhub-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-travel-and-events-data/api/stubhub-events-performers-and-tickets-data) |
+| RapidAPI | [RapidAPI listing (Travel and Events Data team)](https://rapidapi.com/opendata-best-travel-and-events-data/api/stubhub-events-performers-and-tickets-data) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-stubhub-com.opendata.best/s/stubhub-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source stubhub-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/stubhub-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/stubhub-tickets.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/stubhub-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/stubhub-com/](https://kaneliu120.github.io/datasets/stubhub-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/stubhub-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/stubhub-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -816,4 +822,4 @@ No. Keep regional URLs on their original host. Matching numbers can refer to dif
 - [SeatGeek Events | Ticket Prices, Deal Scores & Venues](seatgeek-com.md)
 - [Ticketmaster Events | Dates, Venues & Sale Status](ticketmaster-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

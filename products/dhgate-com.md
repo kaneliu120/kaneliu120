@@ -28,12 +28,21 @@ A spreadsheet of DHgate wholesale search listings for your keyword: each product
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/dhgate-com/openapi.json) |
 | Apify Store | [Apify Actor dhgate-scraper](https://apify.com/lentic_clockss/dhgate-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/dhgate-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/dhgate-wholesale-products-and-sellers) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/dhgate-wholesale) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-dhgate-com.opendata.best/s/dhgate-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source dhgate-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/dhgate-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/dhgate-wholesale-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/dhgate-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/dhgate-com/](https://kaneliu120.github.io/datasets/dhgate-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/dhgate-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/dhgate-wholesale` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/dhgate-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -720,4 +729,4 @@ Yes, when available. Enable expandSkus or includeReviews ; optional rows share m
 - [Walmart Product Cards | Price, Brand & Seller](walmart-com.md)
 - [Watsons Products | PH HK TW TH Prices & Brands](watsons-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

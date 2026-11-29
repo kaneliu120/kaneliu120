@@ -28,12 +28,21 @@ This page sells a reference table of what Xometry publishes about its manufactur
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/xometry-com/openapi.json) |
 | Apify Store | [Apify Actor xometry-scraper](https://apify.com/lentic_clockss/xometry-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/xometry-com/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/xometry-manufacturing-capabilities-and-materials) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/xometry-manufacturing) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-xometry-com.opendata.best/s/xometry-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source xometry-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/xometry-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/xometry-capabilities.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/xometry-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/xometry-com/](https://kaneliu120.github.io/datasets/xometry-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/xometry-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/xometry-manufacturing` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/xometry-com/v1/capabilities` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -590,4 +599,4 @@ No. CMS endpoints already supply FAQs, images and structured metadata on many mo
 - [MonotaRO Catalog Products | Yen Prices, Brands & Specs](monotaro-com.md)
 - [Thomasnet US Supplier Profiles | Sales, Staff & Headings](thomasnet-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

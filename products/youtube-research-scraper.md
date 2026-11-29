@@ -23,6 +23,9 @@ A spreadsheet of public YouTube videos for a topic search or one channel's uploa
 | Free sample | [Online sample preview](https://shop.opendata.best/samples/youtube-video-research) |
 | Free sample | [Download the sample CSV (no login)](https://shop.opendata.best/samples/youtube-video-research.csv) |
 | Apify Store | [Apify Actor youtube-research-scraper](https://apify.com/lentic_clockss/youtube-research-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source youtube-research-scraper)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/youtube-research-scraper/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/youtube-video-research.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/youtube-research-scraper.md) |
 | Web page | [https://kaneliu120.github.io/datasets/youtube-research-scraper/](https://kaneliu120.github.io/datasets/youtube-research-scraper/) |
@@ -554,4 +557,4 @@ No YouTube Data API key is required. Programmatic access through Apify uses your
 - [TikTok Hashtag Videos | Plays, Likes & Sound Titles](tiktok-com.md)
 - [YouTube Shorts | Views, Channels & Video Links](youtube-shorts-scraper.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

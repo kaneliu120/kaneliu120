@@ -28,12 +28,18 @@ A spreadsheet of Airbnb stays from search results across 90+ country sites. Each
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/airbnb-com/openapi.json) |
 | Apify Store | [Apify Actor airbnb-listings-scraper](https://apify.com/lentic_clockss/airbnb-listings-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/airbnb-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-travel-and-events-data/api/airbnb-stays-listings-prices-and-reviews-data) |
+| RapidAPI | [RapidAPI listing (Travel and Events Data team)](https://rapidapi.com/opendata-best-travel-and-events-data/api/airbnb-stays-listings-prices-and-reviews-data) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-airbnb-com.opendata.best/s/airbnb-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source airbnb-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/airbnb-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/airbnb-stays-snapshot.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/airbnb-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/airbnb-com/](https://kaneliu120.github.io/datasets/airbnb-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/airbnb-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/airbnb-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -579,4 +585,4 @@ Choose the matching market or set currency . If you leave market empty, the stor
 - [Trip.com Hotels | Prices, Ratings & Review Counts](trip-com.md)
 - [TripAdvisor Places | Hotels, Restaurants & Attractions](tripadvisor-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

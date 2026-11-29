@@ -23,6 +23,9 @@ A spreadsheet of an Argentine area's Zonaprop property market from a live search
 | Free sample | [Online sample preview](https://shop.opendata.best/samples/zonaprop-listings) |
 | Free sample | [Download the sample CSV (no login)](https://shop.opendata.best/samples/zonaprop-listings.csv) |
 | Apify Store | [Apify Actor zonaprop-scraper](https://apify.com/lentic_clockss/zonaprop-scraper) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source zonaprop-com-ar)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/zonaprop-com-ar/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/zonaprop-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/zonaprop-com-ar.md) |
 | Web page | [https://kaneliu120.github.io/datasets/zonaprop-com-ar/](https://kaneliu120.github.io/datasets/zonaprop-com-ar/) |
@@ -509,4 +512,4 @@ No. Use search or listing URLs, not addresses ending in -map.html . Agency-direc
 - [Zoopla UK Property Listings | Sale, Rent & Sold Prices](zoopla-co-uk.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -27,12 +27,18 @@ This page offers a spreadsheet of Hugging Face Hub models, with downloads, likes
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/huggingface-co/openapi.json) |
 | Apify Store | [Apify Actor huggingface-scraper](https://apify.com/lentic_clockss/huggingface-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/huggingface-co/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/hugging-face-models-datasets-and-spaces-data) |
+| RapidAPI | [RapidAPI listing (Developer AI and Web Data team)](https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/hugging-face-models-datasets-and-spaces-data) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-hf.opendata.best/s/huggingface-co/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source huggingface-co)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/huggingface-co/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/huggingface-models.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/huggingface-co.md) |
 | Web page | [https://kaneliu120.github.io/datasets/huggingface-co/](https://kaneliu120.github.io/datasets/huggingface-co/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/huggingface-co/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/huggingface-co/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -750,4 +756,4 @@ These modes list catalogs rather than matching keywords. Use model, dataset or S
 - [GitHub Repository Lists | Stars, Forks, Language & Topics](github-com.md)
 - [Google Play Apps | Installs, Ratings & Developer Contacts](play-google-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

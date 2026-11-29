@@ -27,12 +27,18 @@ Public Upwork job postings for your keyword, or the current public feed, as a CS
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/upwork-com/openapi.json) |
 | Apify Store | [Apify Actor upwork-jobs-scraper](https://apify.com/lentic_clockss/upwork-jobs-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/upwork-com/openapi.json) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-jobs-and-talent-data/api/upwork-jobs-freelancers-and-services) |
+| RapidAPI | [RapidAPI listing (Jobs and Talent Data team)](https://rapidapi.com/opendata-best-jobs-and-talent-data/api/upwork-jobs-freelancers-and-services) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-upwork.opendata.best/s/upwork-com/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source upwork-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/upwork-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/upwork-jobs-list.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/upwork-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/upwork-com/](https://kaneliu120.github.io/datasets/upwork-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/upwork-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/upwork-com/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -614,4 +620,4 @@ Send keywords: [] or clear the Console keyword list. Omitting all target fields 
 - [LinkedIn Jobs & Hiring Signals | 45+ Markets](linkedin-com.md)
 - [SEEK Job Listings | Salary Labels, Companies & Dates](seek-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

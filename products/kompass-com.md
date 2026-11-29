@@ -27,12 +27,18 @@ This page sells a CSV of companies from the public Kompass business directory fo
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/kompass-com/openapi.json) |
 | Apify Store | [Apify Actor kompass-scraper](https://apify.com/lentic_clockss/kompass-scraper) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/kompass-b2b-companies-and-products) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/kompass-b2b) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source kompass-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/kompass-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/kompass-companies.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/kompass-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/kompass-com/](https://kaneliu120.github.io/datasets/kompass-com/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/kompass-com/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/kompass-b2b` (API.market key required).
 
 ## Overview
 
@@ -558,4 +564,4 @@ www.kompass.com is a country-selection gateway. Choose a country subdomain for s
 - [Thomasnet US Supplier Profiles | Sales, Staff & Headings](thomasnet-com.md)
 - [Xometry Capability Pages | Processes, Materials & Cases](xometry-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

@@ -27,7 +27,10 @@ This page offers a CSV of public hepsiemlak.com residential listings from across
 | Gemini | [Connect Gemini CLI to the OpenData MCP server](https://shop.opendata.best/pages/ai#ai-client-gemini) |
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/hepsiemlak-com/openapi.json) |
 | Apify Store | [Apify Actor hepsiemlak-scraper](https://apify.com/lentic_clockss/hepsiemlak-scraper) |
-| RapidAPI | [RapidAPI listing](https://rapidapi.com/opendata-best-regional-property-data/api/hepsiemlak-turkey-properties-and-projects) |
+| RapidAPI | [RapidAPI listing (Regional Property Data team)](https://rapidapi.com/opendata-best-regional-property-data/api/hepsiemlak-turkey-properties-and-projects) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source hepsiemlak-com)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/hepsiemlak-com/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/hepsiemlak-listings.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/hepsiemlak-com.md) |
 | Web page | [https://kaneliu120.github.io/datasets/hepsiemlak-com/](https://kaneliu120.github.io/datasets/hepsiemlak-com/) |
@@ -532,4 +535,4 @@ No. en , tr and ru are accepted, but names, descriptions and other source text c
 - [Zoopla UK Property Listings | Sale, Rent & Sold Prices](zoopla-co-uk.md)
 - [Zumper US Rental Listings | Rent Ranges, Beds & Phones](zumper-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._

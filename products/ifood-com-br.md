@@ -27,12 +27,21 @@ A spreadsheet of iFood restaurants in Brazilian cities, with names, restaurant r
 | MCP gateway | [OpenAPI description of this source's MCP tool](https://ai.opendata.best/s/ifood-com-br/openapi.json) |
 | Apify Store | [Apify Actor ifood-scraper](https://apify.com/lentic_clockss/ifood-scraper) |
 | x402 (USDC on Base) | [OpenAPI description, pay per row without an account](https://x402.opendata.best/s/ifood-com-br/openapi.json) |
+| RapidAPI | [RapidAPI listing (kaneliu10 team)](https://rapidapi.com/kaneliu10/api/ifood-brazil-restaurants-and-menus) |
 | API.market | [API.market listing](https://api.market/store/opendata-best/ifood-brazil) |
+| APIHub.io gateway | [OpenAPI 3.0 description of the APIHub.io gateway](https://ah-ifood-com-br.opendata.best/s/ifood-com-br/openapi.json) |
+| n8n | [n8n-nodes-opendata-actors (OpenData Catalog node, source ifood-com-br)](https://www.npmjs.com/package/n8n-nodes-opendata-actors) |
+| Wiki | [Encyclopedia article for this Actor / Worker](https://kaneliu120.github.io/wiki/actors/ifood-com-br/) |
+| Wiki | [Directory of all public Apify Actors and Workers](https://kaneliu120.github.io/wiki/apify-actors/) |
 | Hugging Face | [Sample CSV on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/samples/ifood-menus.csv) |
 | Hugging Face | [Product documentation on Hugging Face](https://huggingface.co/datasets/kane120/opendata-best-public-samples/blob/main/products/ifood-com-br.md) |
 | Web page | [https://kaneliu120.github.io/datasets/ifood-com-br/](https://kaneliu120.github.io/datasets/ifood-com-br/) |
 
 MCP endpoint for this source: `https://ai.opendata.best/s/ifood-com-br/mcp` · all sources: `https://ai.opendata.best/mcp` (MCP clients only).
+
+API.market native MCP endpoint: `https://api.market/api/mcp/opendata-best/ifood-brazil` (API.market key required).
+
+x402 pay-per-call endpoint: `https://x402.opendata.best/s/ifood-com-br/v1/search` (402 quote, USDC on Base).
 
 ## Overview
 
@@ -681,4 +690,4 @@ No. It requests up to 3 rows and uses the same start and row prices as other run
 - [Uber Eats Stores | Ratings, Price Levels & Delivery Times](ubereats-com.md)
 - [Wolt Restaurants & Venues | Ratings, Price Range & Fees](wolt-com.md)
 
-_Generated 2026-11-29 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
+_Generated 2026-11-30 from the live shop catalog, the Actor schemas and README, and the channel configs. Every link returned HTTP 200 when generated._
