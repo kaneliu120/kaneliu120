@@ -1,12 +1,12 @@
 # Hi, I'm Kane 👋
 
-I build **OpenData Best**: public web data from 127 sources (property portals, marketplaces, job boards, food-delivery apps, travel sites, B2B directories and more), delivered four ways: ready-to-order datasets, Apify Actors, MCP tools for AI agents, and pay-per-row APIs.
+I build **OpenData Best**: public web data from many public sources (property portals, marketplaces, job boards, food-delivery apps, travel sites, B2B directories and more), delivered four ways: ready-to-order datasets, Apify Actors, MCP tools for AI agents, and pay-per-row APIs.
 
-[![OpenData Shop](https://img.shields.io/badge/OpenData_Shop-124_datasets-1f6feb?style=flat-square)](https://shop.opendata.best/)
-[![Data catalog](https://img.shields.io/badge/Catalog-127_sources-8b4a1f?style=flat-square)](https://kaneliu120.github.io/datasets/)
-[![Apify Store](https://img.shields.io/badge/Apify_Store-128_Actors-2ea44f?style=flat-square)](https://apify.com/lentic_clockss)
-[![MCP](https://img.shields.io/badge/MCP-114_sources-6f42c1?style=flat-square)](https://ai.opendata.best/)
-[![x402](https://img.shields.io/badge/x402_USDC-99_sources-0052ff?style=flat-square)](https://x402.opendata.best/)
+[![OpenData Shop](https://img.shields.io/badge/OpenData_Shop-datasets-1f6feb?style=flat-square)](https://shop.opendata.best/)
+[![Data catalog](https://img.shields.io/badge/Catalog-all_sources-8b4a1f?style=flat-square)](https://kaneliu120.github.io/datasets/)
+[![Apify Store](https://img.shields.io/badge/Apify_Store-Actors-2ea44f?style=flat-square)](https://apify.com/lentic_clockss)
+[![MCP](https://img.shields.io/badge/MCP-live_source_list-6f42c1?style=flat-square)](https://ai.opendata.best/packs)
+[![x402](https://img.shields.io/badge/x402_USDC-pay_per_row-0052ff?style=flat-square)](https://x402.opendata.best/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bo_Liu-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/boliu2024/)
 
 ---
@@ -15,17 +15,17 @@ I build **OpenData Best**: public web data from 127 sources (property portals, m
 
 | Channel | What you get | Link |
 |---|---|---|
-| **OpenData Shop** | 124 datasets as CSV or Excel. Enter a query and a row count, pay, download. Every product has a free sample CSV. | [shop.opendata.best](https://shop.opendata.best/) |
+| **OpenData Shop** | Datasets as CSV or Excel. Enter a query and a row count, pay, download. Every product has a free sample CSV. | [shop.opendata.best](https://shop.opendata.best/) |
 | **Data catalog** | Every source on one site: what one row contains, sample fields, inputs, and links to all channels. | [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/) |
-| **Apify Store** | 128 Actors, billed per delivered row. Run them from Apify Console, the API, a schedule, n8n, Make or Clay. | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) |
-| **MCP gateway** | 114 sources as MCP tools for Claude, Gemini and other agents. Endpoint: `https://ai.opendata.best/mcp` | [ai.opendata.best](https://ai.opendata.best/) |
-| **x402 gateway** | 99 sources as REST endpoints paid per row in USDC on Base. No account; an unpaid call returns a 402 quote. | [x402.opendata.best](https://x402.opendata.best/) |
-| **Hugging Face** | All 124 free sample CSVs in one public dataset, personal contact columns removed. | [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
-| **API.market / RapidAPI** | 40 / 67 fixed REST APIs with marketplace keys. | [API.market store](https://api.market/store/opendata-best) |
+| **Apify Store** | Actors billed per delivered row. Run them from Apify Console, the API, a schedule, n8n, Make or Clay. | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) |
+| **MCP gateway** | Sources as MCP tools for Claude, Gemini and other agents. Endpoint: `https://ai.opendata.best/mcp`; live list: https://ai.opendata.best/packs | [ai.opendata.best](https://ai.opendata.best/) |
+| **x402 gateway** | Sources as REST endpoints paid per row in USDC on Base. No account; an unpaid call returns a 402 quote. | [x402.opendata.best](https://x402.opendata.best/) |
+| **Hugging Face** | Free sample CSVs in one public dataset, personal contact columns removed. | [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
+| **API.market / RapidAPI** | Fixed REST APIs with marketplace keys. | [API.market store](https://api.market/store/opendata-best) |
 
-## All 127 data products
+## All data products
 
-Every public source with a full specification in [`products/`](products/README.md), a web page on [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/) and an encyclopedia article under [kaneliu120.github.io/wiki/actors](https://kaneliu120.github.io/wiki/apify-actors/). Channel directories: [Apify Actors (127)](https://kaneliu120.github.io/wiki/apify-actors/) · [RapidAPI (112)](https://kaneliu120.github.io/wiki/rapidapi-apis/) · [API.market (40)](https://kaneliu120.github.io/wiki/apimarket-apis/) · [APIHub.io (92)](https://kaneliu120.github.io/wiki/apihub-apis/) · [workflow and agent integrations](https://kaneliu120.github.io/wiki/workflow-and-agent-integrations/).
+Every public source with a full specification in [`products/`](products/README.md), a web page on [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/) and an encyclopedia article under [kaneliu120.github.io/wiki/actors](https://kaneliu120.github.io/wiki/apify-actors/). Channel directories: [Apify Actors](https://kaneliu120.github.io/wiki/apify-actors/) · [RapidAPI](https://kaneliu120.github.io/wiki/rapidapi-apis/) · [API.market](https://kaneliu120.github.io/wiki/apimarket-apis/) · [APIHub.io](https://kaneliu120.github.io/wiki/apihub-apis/) · [workflow and agent integrations](https://kaneliu120.github.io/wiki/workflow-and-agent-integrations/).
 
 ### Real estate (31)
 
