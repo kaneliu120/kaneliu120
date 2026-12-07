@@ -558,7 +558,7 @@ curl -X POST "https://api.apify.com/v2/acts/lentic_clockss~costco-scraper/run-sy
 - One delivered row = one billable unit on every channel. A confirmed empty result, an input error, a source failure or a timeout creates no billable rows.
 - OpenData Shop: first 1,000 rows $5.00 per 1,000, additional rows $3.00 per 1,000, $1.00 minimum. Missing rows are credited to your account balance automatically ([refund policy](https://shop.opendata.best/pages/refund)).
 - Apify: $0.003 per delivered row (Free plan) plus a $0.005 start event per GB of memory.
-- MCP gateway: $0.005 per delivered row (prepaid wallet).
+- MCP gateway: $0.005 per delivered row (prepaid OpenData balance).
 - x402: $0.003 per delivered row in USDC on Base.
 
 ### How much does it cost to scrape Costco?
