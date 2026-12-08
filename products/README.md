@@ -1,4 +1,4 @@
-# OpenData Best product specifications
+# OpenData Shop product specifications
 
 One complete specification per public data source: overview (English and Chinese), every input parameter, every output field, a sample preview, Claude and Gemini setup with prompts, n8n / Clay / Make templates, pricing, limits and FAQ. Web version: [https://kaneliu120.github.io/datasets/](https://kaneliu120.github.io/datasets/).
 
